@@ -69,7 +69,7 @@ window.SAETTA_EN = {
 
   "speed.title": "Saetta versus Windows copy",
   "home.benchText": "We measured three common operations on the same PC and with the same files, all on the same SSD. Each bar shows the time taken: the shorter it is, the sooner the operation finishes.",
-  "speed.explorer": "File Explorer", "speed.replay": "Replay the race", "speed.faster": "faster", "speed.lesstime": "time",
+  "speed.explorer": "File Explorer", "speed.faster": "faster", "speed.lesstime": "time",
   "speed.s1": "Copying 20,000 small files", "speed.s1sub": "64 KB files, 1.3 GB in total", "speed.s1x": "24.7×",
   "speed.s1ex": "3 min 11 s", "speed.s1sa": "7.7 s",
   "speed.s2": "Deleting 20,000 files", "speed.s2sub": "With Saetta's parallel delete engine", "speed.s2x": "4.6×",
@@ -105,6 +105,7 @@ window.SAETTA_EN = {
   "faq.q2": "Are my files safe?", "home.faqA2": "Yes. If you cancel an operation, the files left incomplete are removed, and the files to be replaced stay untouched until Saetta gets to writing them.",
   "faq.q5": "Is Saetta Professional a subscription?", "home.faqA3": "No. It is a one-time purchase, managed by the Microsoft Store and tied to your Microsoft account.",
   "faq.q6": "Which versions of Windows are supported?", "faq.a6": "Windows 11 and Windows 10 from version 1809, on 64-bit PCs.",
+  "faq.q7": "Does it work with Total Commander and other file managers?", "faq.a7": "Yes, from version 1.4.8: with Total Commander, Directory Opus, Double Commander and One Commander. In Saetta, open Settings › File managers and turn on the program's switch: its card says which keys and buttons go to Saetta.",
 
   "final.title": "Try Saetta on your next copy.", "final.text": "It is free on the Microsoft Store and installation takes a few seconds.",
   "foot.label": "Legal notes", "foot.privacy": "Privacy", "foot.licenses": "Third-party notices", "foot.copy": "© 2026 WumingDev. All rights reserved.", "foot.contact": "Contact",
@@ -185,4 +186,5 @@ window.SAETTA_EN = {
   "bm.sumBestVs": "faster than {name}, at most",
   "bm.versions": "Measured on {date}. PC: {pc}. Versions: {versions}.",
   "bm.versionsAlso": "{scenarios}: measured on {date}, versions: {versions}."
+
 };

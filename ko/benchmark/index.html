@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko" data-lang="ko" data-page="benchmark/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saetta 벤치마크: 파일 탐색기, TeraCopy, FastCopy, robocopy와 비교</title>
+<meta name="description" content="파일 탐색기, TeraCopy, FastCopy, robocopy와 비교한 Saetta의 모든 측정 결과: SSD, 하드 디스크, USB 메모리, SD 카드에서 복사와 삭제. 같은 PC, 같은 파일, 측정 방법 공개.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#211D52">
+<!-- seo: written by tools/build-site.py -->
+<link rel="canonical" href="https://saetta.net/ko/benchmark/">
+<link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/">
+<link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/">
+<link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/">
+<link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/">
+<link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/">
+<link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/">
+<link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/">
+<link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Saetta">
+<meta property="og:url" content="https://saetta.net/ko/benchmark/">
+<meta property="og:title" content="Saetta 벤치마크: 파일 탐색기, TeraCopy, FastCopy, robocopy와 비교">
+<meta property="og:description" content="파일 탐색기, TeraCopy, FastCopy, robocopy와 비교한 Saetta의 모든 측정 결과: SSD, 하드 디스크, USB 메모리, SD 카드에서 복사와 삭제. 같은 PC, 같은 파일, 측정 방법 공개.">
+<meta property="og:image" content="https://saetta.net/assets/saetta-512.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Saetta",
+  "alternateName": "Saetta – Fast File Copy",
+  "url": "https://saetta.net/ko/benchmark/",
+  "description": "파일 탐색기, TeraCopy, FastCopy, robocopy와 비교한 Saetta의 모든 측정 결과: SSD, 하드 디스크, USB 메모리, SD 카드에서 복사와 삭제. 같은 PC, 같은 파일, 측정 방법 공개.",
+  "inLanguage": "ko",
+  "operatingSystem": "Windows 10, Windows 11",
+  "applicationCategory": "UtilitiesApplication",
+  "image": "https://saetta.net/assets/saetta-512.png",
+  "downloadUrl": "https://apps.microsoft.com/detail/9N3TNPDLFPZW",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Saetta",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "url": "https://apps.microsoft.com/detail/9N3TNPDLFPZW"
+    },
+    {
+      "@type": "Offer",
+      "name": "Saetta Professional",
+      "price": "29.99",
+      "priceCurrency": "EUR",
+      "url": "https://apps.microsoft.com/detail/9N3TNPDLFPZW"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Saetta",
+  "alternateName": "Saetta – Fast File Copy",
+  "url": "https://saetta.net/"
+}
+</script>
+<!-- /seo -->
+<script>/* html.js: scripts run. html.sa-js: the entrances wait, hidden from the first paint, until they come into view (js/site.js plays them); if that script never arrives, after 4 s everything shows. */(function (d) { d.classList.add("js"); try { if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) { d.classList.add("sa-js"); setTimeout(function () { if (!window.SAETTA_UI) d.classList.remove("sa-js"); }, 4000); } } catch (e) {} })(document.documentElement);</script>
+<link rel="icon" href="../../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/saetta-192.png">
+<link rel="apple-touch-icon" href="../../assets/saetta-256.png">
+<link rel="preload" href="../../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/site.css?v=44">
+<link rel="stylesheet" href="../../css/bench.css?v=44">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container site-bar">
+    <a class="brand" href="../"><img src="../../assets/saetta-64.png" alt="" width="30" height="30"><span>Saetta</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴" data-i18n-aria="nav.menu"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path class="ic-open" d="M3 6h16M3 11h16M3 16h16"></path><path class="ic-close" d="M5 5l12 12M17 5 5 17"></path></svg></button>
+    <nav class="site-nav" id="site-nav" aria-label="주 메뉴" data-i18n-aria="nav.label">
+      <a class="nav-link" href="../#cosa-fa" data-i18n="nav.features">기능</a>
+      <a class="nav-link" href="../benchmark/" aria-current="page" data-i18n="nav.bench">벤치마크</a>
+      <a class="nav-link" href="../#prezzi" data-i18n="nav.prices">가격</a>
+      <a class="nav-link" href="../#domande" data-i18n="nav.faq">질문</a>
+      <a class="nav-link" href="../changelog/" data-i18n="foot.changelog">새로운 기능</a>
+      <span class="nav-tools">
+        <select class="chip lang-select" id="lang" aria-label="언어" data-i18n-aria="nav.lang"><option value="it" lang="it">IT</option><option value="en" lang="en">EN</option><option value="de" lang="de">DE</option><option value="es" lang="es">ES</option><option value="fr" lang="fr">FR</option><option value="zh" lang="zh-Hans">中文</option><option value="ko" lang="ko">한국어</option></select>
+        <button class="chip theme-btn" id="theme" type="button" aria-label="밝은 테마 또는 어두운 테마" data-i18n-aria="nav.theme"><svg class="ic-moon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg><svg class="ic-sun" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+      </span>
+      <a class="btn btn-light btn-sm store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW" data-i18n="nav.get">무료 다운로드</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="page-hero bm-top" aria-labelledby="bm-title">
+  <div class="container">
+    <div class="stack-head bm-hero">
+      <p class="eyebrow sa-in" data-i18n="bm.eyebrow">전체 벤치마크</p>
+      <h1 class="sa-in" id="bm-title" data-i18n="bm.title">Saetta와 파일 탐색기 비교</h1>
+      <p class="lead sa-in" data-i18n="bm.lead">같은 파일, 같은 PC, 같은 디스크. Saetta가 지는 결과까지 모든 측정 결과를 여기서 볼 수 있습니다.</p>
+    </div>
+    <div class="bm-vs sa-in2" id="bm-vs" hidden>
+      <span class="bm-vs-label" id="bm-vs-label" data-i18n="bm.vsLabel">비교 대상</span>
+      <div class="bm-vs-options" id="bm-vs-options" role="radiogroup" aria-labelledby="bm-vs-label"></div>
+    </div>
+    <div class="bm-summary sa-in2" id="bm-summary"></div>
+    <a class="btn btn-outline-light btn-md bm-method-link sa-in2" href="#metodo"><span data-i18n="bm.navMethod">측정 방법</span><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5"></path></svg></a>
+  </div>
+</section>
+
+<section class="section bm-results" id="risultati" aria-labelledby="bm-results-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title sa-h" id="bm-results-title" data-i18n="bm.resultsTitle">결과</h2>
+      <p class="intro sa-rv" data-i18n="bm.resultsText">복사 종류를 고르세요. 막대는 데이터가 디스크에 써질 때까지 걸린 시간입니다. 짧을수록 빨리 끝납니다. 세 번 실행한 결과의 중앙값이며, 막대 위에 마우스를 올리면 세 번의 결과를 모두 볼 수 있습니다.</p>
+    </div>
+    <div class="bm-tabs" id="bm-tabs" role="tablist" aria-labelledby="bm-results-title"></div>
+    <div class="bm-key">
+      <p class="bm-scenario" id="bm-scenario"></p>
+      <div class="bm-legend" id="bm-legend"></div>
+    </div>
+    <div class="bm-rows" id="bm-rows" role="tabpanel"></div>
+    <button class="btn btn-ghost bm-toggle" id="bm-table-toggle" type="button" aria-expanded="false" aria-controls="bm-table" data-i18n="bm.showTable" hidden>표로 보기</button>
+    <div class="bm-table" id="bm-table" hidden></div>
+    <p class="card bm-empty" id="bm-empty" data-i18n="bm.empty">전체 벤치마크 결과가 곧 공개됩니다.</p>
+    <noscript><p class="card bm-empty bm-noscript" data-i18n="bm.noScript">결과 차트는 JavaScript로 그립니다. 보려면 JavaScript를 켜세요.</p></noscript>
+  </div>
+</section>
+
+<section class="section section-alt" id="metodo" aria-labelledby="bm-method-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title sa-h" id="bm-method-title" data-i18n="bm.methodTitle">측정 방법</h2>
+      <p class="intro sa-rv" data-i18n="bm.methodText">모든 프로그램을 같은 조건에서 측정했습니다. 테스트를 직접 반복해 보고 싶다면 스크립트를 요청하세요.</p>
+    </div>
+    <ul class="bm-method">
+      <li data-i18n-html="bm.m1">모든 프로그램에 <b>같은 PC</b>, 같은 파일, 같은 디스크를 사용했습니다.</li>
+      <li data-i18n-html="bm.m2">복사할 때마다 대상을 비우고 <b>Windows 메모리를 비워</b> 모든 프로그램이 실제로 디스크에서 읽게 했습니다.</li>
+      <li data-i18n-html="bm.m3">시간은 시작부터 <b>데이터가 대상 디스크에 써질 때까지</b> 잽니다. 시계를 멈추기 전에 Windows 캐시를 비웁니다.</li>
+      <li data-i18n-html="bm.m4"><b>Saetta는 앱에서 측정</b>합니다. 실제로 사용하는 방식 그대로, 파일 탐색기 메뉴에서처럼 복사를 시작하고 작업이 기록에 나타나면 시간을 멈춥니다. 앱 시작 시간도 포함됩니다.</li>
+      <li data-i18n-html="bm.m5"><b>파일 탐색기</b>는 복사해서 붙여넣을 때 쓰는 Windows 자체 복사 엔진으로 측정합니다.</li>
+      <li data-i18n-html="bm.m10"><b>TeraCopy와 FastCopy</b>는 각자의 파일 탐색기 메뉴에서처럼 시작하고 끝나면 스스로 닫힙니다. Saetta와 마찬가지로 시작 시간도 포함됩니다. 어떤 프로그램도 복사 후 파일을 검증하지 않습니다.</li>
+      <li data-i18n-html="bm.m11">Windows의 명령줄 복사 도구인 <b>robocopy</b>는 터미널에서 실행하며 스레드 8개로 동시에 복사합니다.</li>
+      <li data-i18n-html="bm.m6">프로그램마다 <b>세 번 실행</b>하며, 매번 순서를 바꾸고, 계산에 넣지 않는 준비 복사를 먼저 합니다. 표시된 값은 <b>중앙값</b>입니다.</li>
+      <li data-i18n-html="bm.m7"><b>삭제</b>는 모든 프로그램이 휴지통 없이 영구 삭제합니다. Saetta는 확인 창에서 예를 누른 순간부터 시간을 잽니다.</li>
+      <li data-i18n-html="bm.m8">평소 쓰는 PC처럼 모든 테스트 동안 백신을 켜 두었습니다.</li>
+      <li data-i18n-html="bm.m9"><b>큰 파일</b>에서는 모든 프로그램이 디스크 속도에 이릅니다. 그래서 차이가 작고, 결과에도 그대로 나타납니다.</li>
+    </ul>
+    <div class="bm-foot">
+      <p class="small" id="bm-versions"></p>
+      <p class="small" data-i18n-html="bm.m12">TeraCopy와 FastCopy는 각 소유자의 상표입니다.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-bar">
+    <span data-i18n="foot.copy">© 2026 WumingDev. 모든 권리 보유.</span>
+    <nav class="footer-nav" aria-label="법적 고지" data-i18n-aria="foot.label">
+      <a href="../changelog/" data-i18n="foot.changelog">새로운 기능</a>
+      <a href="../../terms.html" data-i18n="foot.terms">약관</a>
+      <a href="../../privacy.html" data-i18n="foot.privacy">개인정보</a>
+      <a href="../../third-party-notices.txt" data-i18n="foot.licenses">타사 고지</a>
+      <a href="mailto:wumingdev9472@gmail.com" data-i18n="foot.contact">문의</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../../js/i18n-ko.js?v=44"></script>
+<script src="../../js/site.js?v=44"></script>
+<script src="../../js/bench-full.js?v=4"></script>
+<script src="../../js/bench-page.js?v=44"></script>
+</body>
+</html>

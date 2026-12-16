@@ -5,7 +5,7 @@
   const STORE_URL = "https://apps.microsoft.com/detail/9N3TNPDLFPZW";   /* as in site.js */
   const lang = document.documentElement.dataset.lang || "it";
   const page = document.documentElement.dataset.page || "";
-  const PAGES = { en: "/", it: "/it/", de: "/de/", es: "/es/", zh: "/zh/" };
+  const PAGES = { en: "/", it: "/it/", de: "/de/", es: "/es/", fr: "/fr/", zh: "/zh/", ko: "/ko/" };
 
   const select = document.getElementById("lang");
   select.value = lang;

@@ -148,6 +148,11 @@ button, select { font: inherit; }
 :lang(zh) :is(h1, h2, h3) { letter-spacing: 0; }
 :lang(zh) :is(h1, .section-title, .final h2) { line-height: 1.15; }
 :lang(zh) :is(p, li, dd, .section-title, .final h2) { text-wrap: pretty; }
+/* Korean: the same, and lines break between words (spaces), never inside one. */
+:lang(ko) :is(h1, h2, h3) { letter-spacing: 0; }
+:lang(ko) :is(h1, .section-title, .final h2) { line-height: 1.2; }
+:lang(ko) :is(p, li, dd, .section-title, .final h2) { text-wrap: pretty; }
+:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
 .nb { white-space: nowrap; }
 
 /* Layout. As in D, the 1280 px are the content: the side padding is added to them. */
@@ -562,8 +567,6 @@ select.chip option { background: #211D52; color: #FFFFFF; }
 .sa-js .sa-race-card:not(.sa-go) .sa-tl { opacity: 0; }
 .sa-js .sa-race-card.sa-go .sa-race { animation: sa-draw var(--dur) linear .5s both; }
 .sa-js .sa-race-card.sa-go .sa-tl { animation: sa-fade .35s ease calc(.5s + var(--dur)) both; }
-/* Nothing to replay without the race. */
-:root:not(.sa-js) .race-replay { display: none; }
 /* Keyboard focus never lands on something still hidden (site.js also plays its entrance). */
 .sa-js :is(.sa-h, .sa-rv, .sa-from-r, .sa-from-l, .sa-sub, .sa-pop):focus-within { opacity: 1; }
 
@@ -572,7 +575,7 @@ select.chip option { background: #211D52; color: #FFFFFF; }
   .sa-js :is(.sa-h, .sa-rv, .sa-from-r, .sa-from-l, .sa-sub, .sa-pop) { opacity: 1 !important; animation: none !important; transform: none !important; }
   .sa-js :is(.sa-rule, .sa-grow), .sa-js .sa-race-card .sa-race { transform: none !important; animation: none !important; }
   .sa-js .sa-race-card .sa-tl { opacity: 1 !important; animation: none !important; }
-  .sa-replay, .race-replay, .menu-btn { display: none !important; }
+  .sa-replay, .menu-btn { display: none !important; }
 }
 
 @keyframes sa-up { from { transform: translateY(105%); } to { transform: none; } }
@@ -593,5 +596,5 @@ select.chip option { background: #211D52; color: #FFFFFF; }
   .sa-line, .sa-in, .sa-in2 { animation: none; }
   .btn, .card-hover, .shot, .store-badge, .nav-link, .footer-nav a, .faq-plus, .chip, .sa-replay { transition: none; }
   .btn:hover, .btn:hover svg, .card-hover:hover, .shot:hover, .store-badge:hover { translate: none; }
-  .race-replay, .sa-replay { display: none; }
+  .sa-replay { display: none; }
 }

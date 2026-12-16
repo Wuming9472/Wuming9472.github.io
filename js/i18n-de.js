@@ -62,7 +62,7 @@ window.SAETTA_DE = {
 
   "speed.title": "Saetta im Vergleich zum Kopieren von Windows",
   "home.benchText": "Wir haben drei alltägliche Vorgänge auf demselben PC und mit denselben Dateien gemessen, alle auf derselben SSD. Jeder Balken zeigt die benötigte Zeit: Je kürzer er ist, desto früher ist der Vorgang beendet.",
-  "speed.explorer": "Datei-Explorer", "speed.replay": "Rennen wiederholen", "speed.faster": "schneller", "speed.lesstime": "Zeit",
+  "speed.explorer": "Datei-Explorer", "speed.faster": "schneller", "speed.lesstime": "Zeit",
   "speed.s1": "20.000 kleine Dateien kopieren", "speed.s1sub": "Dateien à 64 KB, insgesamt 1,3 GB", "speed.s1x": "24,7×",
   "speed.s1ex": "3 min 11 s", "speed.s1sa": "7,7 s",
   "speed.s2": "20.000 Dateien löschen", "speed.s2sub": "Mit der parallelen Lösch-Engine von Saetta", "speed.s2x": "4,6×",
@@ -99,6 +99,7 @@ window.SAETTA_DE = {
   "faq.q2": "Sind meine Dateien sicher?", "home.faqA2": "Ja. Brechen Sie einen Vorgang ab, werden unvollständige Dateien entfernt, und Dateien, die ersetzt werden sollen, bleiben unverändert, bis Saetta sie schreibt.",
   "faq.q5": "Ist Saetta Professional ein Abonnement?", "home.faqA3": "Nein. Es ist ein einmaliger Kauf, verwaltet vom Microsoft Store und an Ihr Microsoft-Konto gebunden.",
   "faq.q6": "Welche Windows-Versionen werden unterstützt?", "faq.a6": "Windows 11 und Windows 10 ab Version 1809, auf 64-Bit-PCs.",
+  "faq.q7": "Funktioniert Saetta mit Total Commander und anderen Dateimanagern?", "faq.a7": "Ja, ab Version 1.4.8: mit Total Commander, Directory Opus, Double Commander und One Commander. Öffnen Sie in Saetta Einstellungen › Dateimanager und schalten Sie den Schalter des Programms ein: Dort steht, welche Tasten und Schaltflächen an Saetta gehen.",
 
   "final.title": "Probieren Sie Saetta bei Ihrer nächsten Kopie aus.", "final.text": "Es ist kostenlos im Microsoft Store, und die Installation dauert nur wenige Sekunden.",
   "foot.label": "Rechtliche Hinweise", "foot.privacy": "Datenschutz", "foot.licenses": "Hinweise zu Drittanbietern", "foot.copy": "© 2026 WumingDev. Alle Rechte vorbehalten.", "foot.contact": "Kontakt",
@@ -179,4 +180,5 @@ window.SAETTA_DE = {
   "bm.sumBestVs": "schneller als {name}, höchstens",
   "bm.versions": "Gemessen am {date}. PC: {pc}. Versionen: {versions}.",
   "bm.versionsAlso": "{scenarios}: gemessen am {date}, Versionen: {versions}."
+
 };

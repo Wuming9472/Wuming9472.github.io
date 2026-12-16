@@ -4,7 +4,7 @@
 
 /* Set these before publishing. */
 const STORE_URL = "https://apps.microsoft.com/detail/9N3TNPDLFPZW";
-const PRO_PRICE = { it: "29,99 €", en: "€29.99", de: "29,99 €", es: "29,99 €", zh: "€29.99" };
+const PRO_PRICE = { it: "29,99 €", en: "€29.99", de: "29,99 €", es: "29,99 €", fr: "29,99 €", zh: "€29.99", ko: "€29.99" };
 
 (function () {
   "use strict";
@@ -17,13 +17,13 @@ const PRO_PRICE = { it: "29,99 €", en: "€29.99", de: "29,99 €", es: "29,99
 
   /* ---------------- Header ---------------- */
   /* Each language has its own pages, written by tools/build-site.py (English at the root, the
-     others in /it/, /de/, /es/, /zh/). A language picked here is remembered: the English page
+     others in /it/, /de/, /es/, /fr/, /zh/, /ko/). A language picked here is remembered: the English page
      at the root sends a visitor to it before anything is drawn. The same page in the other
      language (html[data-page], e.g. "benchmark/"), at the same place (the hash).
      A page whose own script runs the language picker says so with <html data-own-lang> (the
      text pages, which switch language in place), one that runs the theme button with
      data-own-theme: then this script leaves that control alone. */
-  const PAGES = { en: "/", it: "/it/", de: "/de/", es: "/es/", zh: "/zh/" };
+  const PAGES = { en: "/", it: "/it/", de: "/de/", es: "/es/", fr: "/fr/", zh: "/zh/", ko: "/ko/" };
   const picker = document.getElementById("lang");
   if (picker && !root.hasAttribute("data-own-lang")) {
     picker.value = lang;
@@ -113,22 +113,6 @@ const PRO_PRICE = { it: "29,99 €", en: "€29.99", de: "29,99 €", es: "29,99
       if (hidden) hidden.classList.add("sa-on");
     });
   }
-
-  /* "Riproduci la gara": the races already run start again, those in view at once; the others
-     when they next come wholly into view, so that they are seen. */
-  document.querySelectorAll(".race-replay").forEach(button => {
-    button.addEventListener("click", () => {
-      document.querySelectorAll(".sa-race-card.sa-go").forEach(card => {
-        card.classList.remove("sa-go");
-        const bars = card.querySelector(".sa-race-bars");
-        const r = bars && bars.getBoundingClientRect();
-        if (!io || !r || (r.top >= 0 && r.bottom <= innerHeight)) {
-          void card.offsetWidth;
-          card.classList.add("sa-go");
-        } else io.observe(bars);
-      });
-    });
-  });
 
   /* ---------------- The bolt ---------------- */
   /* The intro plays once, then the loop, seamlessly: the intro ends on the clip's frame 139, the

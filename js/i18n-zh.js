@@ -64,7 +64,7 @@ window.SAETTA_ZH = {
 
   "speed.title": "Saetta 对比 Windows 复制",
   "home.benchText": "我们在同一台电脑上、使用相同的文件测量了三种常见操作，全部在同一块 SSD 上进行。每根条形表示所用时间：越短，操作完成得越早。",
-  "speed.explorer": "文件资源管理器", "speed.replay": "重播比赛", "speed.faster": "更快", "speed.lesstime": "用时",
+  "speed.explorer": "文件资源管理器", "speed.faster": "更快", "speed.lesstime": "用时",
   "speed.s1": "复制 20,000 个小文件", "speed.s1sub": "64 KB 文件，共 1.3 GB", "speed.s1x": "24.7×",
   "speed.s1ex": "3 min 11 s", "speed.s1sa": "7.7 s",
   "speed.s2": "删除 20,000 个文件", "speed.s2sub": "使用 Saetta 的并行删除引擎", "speed.s2x": "4.6×",
@@ -102,6 +102,7 @@ window.SAETTA_ZH = {
   "faq.q2": "我的文件安全吗？", "home.faqA2": "安全。如果你取消操作，未完成的文件会被移除，而要替换的文件在 Saetta 开始写入它们之前保持不变。",
   "faq.q5": "Saetta Professional 是订阅吗？", "home.faqA3": "不是。它是一次性购买，由 Microsoft Store 管理，并与你的 Microsoft 账户绑定。",
   "faq.q6": "支持哪些 Windows 版本？", "faq.a6": "Windows 11 和 Windows 10 1809 及更高版本，64 位电脑。",
+  "faq.q7": "能和 Total Commander 等其他文件管理器一起用吗？", "faq.a7": "可以，从 1.4.8 版开始支持 Total Commander、Directory Opus、Double Commander 和 One Commander。在 Saetta 中打开“设置 › 文件管理器”，打开该程序的开关：卡片上会说明哪些按键和按钮交给 Saetta。",
 
   "final.title": "下次复制时试试 Saetta。", "final.text": "在 Microsoft Store 免费获取，几秒钟即可安装。",
   "foot.label": "法律声明", "foot.privacy": "隐私", "foot.licenses": "第三方声明", "foot.copy": "© 2026 WumingDev。保留所有权利。", "foot.contact": "联系方式",
@@ -182,4 +183,5 @@ window.SAETTA_ZH = {
   "bm.sumBestVs": "最高比 {name} 快",
   "bm.versions": "测量日期：{date}。电脑：{pc}。版本：{versions}。",
   "bm.versionsAlso": "{scenarios}：测量日期 {date}，版本：{versions}。"
+
 };

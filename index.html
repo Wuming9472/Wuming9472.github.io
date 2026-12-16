@@ -13,7 +13,9 @@
 <link rel="alternate" hreflang="it" href="https://saetta.net/it/">
 <link rel="alternate" hreflang="de" href="https://saetta.net/de/">
 <link rel="alternate" hreflang="es" href="https://saetta.net/es/">
+<link rel="alternate" hreflang="fr" href="https://saetta.net/fr/">
 <link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/">
+<link rel="alternate" hreflang="ko" href="https://saetta.net/ko/">
 <link rel="alternate" hreflang="x-default" href="https://saetta.net/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Saetta">
@@ -68,7 +70,7 @@
    language, has its own page goes there before anything is drawn, to the same part of it
    (#fastcopy-ssd on the benchmarks page). */
 (function () {
-  var pages = { en: "", it: "/it/", de: "/de/", es: "/es/", zh: "/zh/" }, pick = null;
+  var pages = { en: "", it: "/it/", de: "/de/", es: "/es/", fr: "/fr/", zh: "/zh/", ko: "/ko/" }, pick = null;
   try { pick = localStorage.getItem("saetta-language"); } catch (e) {}
   if (!(pick in pages)) {
     var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
@@ -83,7 +85,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/saetta-192.png">
 <link rel="apple-touch-icon" href="assets/saetta-256.png">
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=42">
+<link rel="stylesheet" href="css/site.css?v=44">
 </head>
 <body>
 
@@ -98,7 +100,7 @@
       <a class="nav-link" href="#domande" data-i18n="nav.faq">Questions</a>
       <a class="nav-link" href="changelog/" data-i18n="foot.changelog">What's new</a>
       <span class="nav-tools">
-        <select class="chip lang-select" id="lang" aria-label="Language" data-i18n-aria="nav.lang"><option value="it" lang="it">IT</option><option value="en" lang="en">EN</option><option value="de" lang="de">DE</option><option value="es" lang="es">ES</option><option value="zh" lang="zh-Hans">中文</option></select>
+        <select class="chip lang-select" id="lang" aria-label="Language" data-i18n-aria="nav.lang"><option value="it" lang="it">IT</option><option value="en" lang="en">EN</option><option value="de" lang="de">DE</option><option value="es" lang="es">ES</option><option value="fr" lang="fr">FR</option><option value="zh" lang="zh-Hans">中文</option><option value="ko" lang="ko">한국어</option></select>
         <button class="chip theme-btn" id="theme" type="button" aria-label="Light or dark theme" data-i18n-aria="nav.theme"><svg class="ic-moon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg><svg class="ic-sun" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
       </span>
       <a class="btn btn-light btn-sm store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW" data-i18n="nav.get">Download free</a>
@@ -295,7 +297,6 @@
       <h2 class="section-title sa-h" id="benchmark-title" data-i18n="speed.title">Saetta versus Windows copy</h2>
       <div class="bench-intro sa-rv">
         <p class="intro" data-i18n="home.benchText">We measured three common operations on the same PC and with the same files, all on the same SSD. Each bar shows the time taken: the shorter it is, the sooner the operation finishes.</p>
-        <button class="btn btn-ghost race-replay" type="button"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2.5 8a5.5 5.5 0 1 0 1.6-3.9M2.5 2.5v3.2h3.2"></path></svg><span data-i18n="speed.replay">Replay the race</span></button>
       </div>
     </div>
 
@@ -447,6 +448,7 @@
       <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q2">Are my files safe?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA2">Yes. If you cancel an operation, the files left incomplete are removed, and the files to be replaced stay untouched until Saetta gets to writing them.</p></details>
       <details class="sa-rv"><summary><span data-i18n="faq.q5">Is Saetta Professional a subscription?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA3">No. It is a one-time purchase, managed by the Microsoft Store and tied to your Microsoft account.</p></details>
       <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q6">Which versions of Windows are supported?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">Windows 11 and Windows 10 from version 1809, on 64-bit PCs.</p></details>
+      <details class="sa-rv"><summary><span data-i18n="faq.q7">Does it work with Total Commander and other file managers?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">Yes, from version 1.4.8: with Total Commander, Directory Opus, Double Commander and One Commander. In Saetta, open Settings › File managers and turn on the program's switch: its card says which keys and buttons go to Saetta.</p></details>
     </div>
   </div>
 </section>
@@ -479,7 +481,7 @@
   </div>
 </footer>
 
-<script src="js/i18n-en.js?v=42"></script>
-<script src="js/site.js?v=42"></script>
+<script src="js/i18n-en.js?v=44"></script>
+<script src="js/site.js?v=44"></script>
 </body>
 </html>

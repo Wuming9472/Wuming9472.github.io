@@ -63,7 +63,7 @@ window.SAETTA_ES = {
 
   "speed.title": "Saetta frente a la copia de Windows",
   "home.benchText": "Medimos tres operaciones habituales en el mismo PC y con los mismos archivos, todas en el mismo SSD. Cada barra indica el tiempo empleado: cuanto más corta, antes termina la operación.",
-  "speed.explorer": "Explorador de archivos", "speed.replay": "Repetir la carrera", "speed.faster": "más rápido", "speed.lesstime": "tiempo",
+  "speed.explorer": "Explorador de archivos", "speed.faster": "más rápido", "speed.lesstime": "tiempo",
   "speed.s1": "Copiar 20.000 archivos pequeños", "speed.s1sub": "Archivos de 64 KB, 1,3 GB en total", "speed.s1x": "24,7×",
   "speed.s1ex": "3 min 11 s", "speed.s1sa": "7,7 s",
   "speed.s2": "Eliminar 20.000 archivos", "speed.s2sub": "Con el motor de eliminación paralelo de Saetta", "speed.s2x": "4,6×",
@@ -102,6 +102,7 @@ window.SAETTA_ES = {
   "faq.q2": "¿Están seguros mis archivos?", "home.faqA2": "Sí. Si cancelas una operación, se eliminan los archivos que quedaron incompletos, y los archivos que hay que reemplazar quedan intactos hasta que Saetta llega a escribirlos.",
   "faq.q5": "¿Saetta Professional es una suscripción?", "home.faqA3": "No. Es una compra única, gestionada por Microsoft Store y vinculada a tu cuenta de Microsoft.",
   "faq.q6": "¿Qué versiones de Windows son compatibles?", "faq.a6": "Windows 11 y Windows 10 a partir de la versión 1809, en PC de 64 bits.",
+  "faq.q7": "¿Funciona con Total Commander y otros gestores de archivos?", "faq.a7": "Sí, desde la versión 1.4.8: con Total Commander, Directory Opus, Double Commander y One Commander. En Saetta, abre Configuración › Gestores de archivos y activa el interruptor del programa: su tarjeta indica qué teclas y botones pasan a Saetta.",
 
   "final.title": "Prueba Saetta en tu próxima copia.", "final.text": "Es gratis en Microsoft Store y se instala en pocos segundos.",
   "foot.label": "Avisos legales", "foot.privacy": "Privacidad", "foot.licenses": "Avisos de terceros", "foot.copy": "© 2026 WumingDev. Todos los derechos reservados.", "foot.contact": "Contacto",
@@ -182,4 +183,5 @@ window.SAETTA_ES = {
   "bm.sumBestVs": "más rápido que {name}, como máximo",
   "bm.versions": "Medido el {date}. PC: {pc}. Versiones: {versions}.",
   "bm.versionsAlso": "{scenarios}: medido el {date}, versiones: {versions}."
+
 };

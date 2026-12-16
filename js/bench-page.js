@@ -10,7 +10,7 @@
    (bm.* keys in js/i18n-<lang>.js). */
 (function () {
   const lang = document.documentElement.dataset.lang || "it";
-  const LOCALES = { it: "it-IT", en: "en-US", de: "de-DE", es: "es-ES", zh: "zh-CN" };
+  const LOCALES = { it: "it-IT", en: "en-US", de: "de-DE", es: "es-ES", fr: "fr-FR", zh: "zh-CN", ko: "ko-KR" };
 
   const IT = {
     "bm.title": "Saetta contro Esplora file", "bm.titleVs": "Saetta contro {name}",

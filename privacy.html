@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="assets/saetta-192.png">
 <link rel="apple-touch-icon" href="assets/saetta-256.png">
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=42">
+<link rel="stylesheet" href="css/site.css?v=44">
 <style>
 /* A #it, #en... link only picks the language: the page stays at its top, with the header in
    view (the article is the whole page). */
@@ -25,7 +25,7 @@
   <div class="container site-bar">
     <a class="brand" href="index.html" data-home><img src="assets/saetta-64.png" alt="" width="30" height="30"><span>Saetta</span></a>
     <span class="nav-tools">
-      <select class="chip lang-select" id="lang" aria-label="Lingua"><option value="it" lang="it">IT</option><option value="en" lang="en">EN</option><option value="de" lang="de">DE</option><option value="es" lang="es">ES</option><option value="zh" lang="zh-Hans">中文</option></select>
+      <select class="chip lang-select" id="lang" aria-label="Lingua"><option value="it" lang="it">IT</option><option value="en" lang="en">EN</option><option value="de" lang="de">DE</option><option value="es" lang="es">ES</option><option value="fr" lang="fr">FR</option><option value="zh" lang="zh-Hans">中文</option><option value="ko" lang="ko">한국어</option></select>
       <button class="chip theme-btn" id="theme" type="button" aria-label="Tema chiaro o scuro"><svg class="ic-moon" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg><svg class="ic-sun" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
     </span>
   </div>
@@ -177,6 +177,42 @@
     <p>Si esta política cambia, la nueva versión se publicará aquí con la fecha actualizada. Para cualquier pregunta: <a href="mailto:wumingdev9472@gmail.com">wumingdev9472@gmail.com</a></p>
   </article>
 
+  <article class="doc" id="fr" lang="fr">
+    <div class="eyebrow">Confidentialité</div>
+    <h1>Politique de confidentialité</h1>
+    <p class="meta">Dernière mise à jour&#160;: 13 novembre 2026</p>
+
+    <p class="key">Saetta ne collecte aucune donnée personnelle. Il ne demande pas de compte, n'affiche pas de publicité et ne fait pas de statistiques d'utilisation. Il ne se connecte à Internet que pour ce qui est décrit ci-dessous&#160;: la licence, les mises à jour et les messages que vous choisissez de nous envoyer.</p>
+    <p>Saetta est un programme pour Windows de WumingDev qui copie, déplace et supprime des fichiers. Il ne travaille que sur les fichiers et les dossiers que vous lui indiquez, et leur contenu ne quitte jamais votre PC.</p>
+
+    <h2>Ce qui reste sur votre PC</h2>
+    <p>Pour fonctionner, Saetta enregistre dans son propre dossier sur votre ordinateur&#160;:</p>
+    <ul>
+      <li>les paramètres&#160;;</li>
+      <li>l'historique des opérations&#160;: chemins, nombre de fichiers, tailles, durée et résultat&#160;;</li>
+      <li>les tâches en cours, pour pouvoir les reprendre après une interruption&#160;;</li>
+      <li>un journal des erreurs, pour diagnostiquer d'éventuels problèmes.</li>
+    </ul>
+    <p>Si vous activez les rapports, Saetta les enregistre dans le dossier que vous choisissez. L'historique s'efface depuis l'application avec «&#160;Effacer l'historique&#160;»&#160;; la désinstallation de Saetta efface tout le reste, sauf les rapports.</p>
+
+    <h2>Raccourcis clavier</h2>
+    <p>Si vous les activez, Saetta n'intervient que sur Ctrl+V et Suppr lorsque l'Explorateur de fichiers est au premier plan. Il ignore toutes les autres touches et n'enregistre ni n'envoie rien de ce que vous tapez.</p>
+
+    <h2>Achats et mises à jour</h2>
+    <p>Saetta Professional s'achète depuis l'application, via le Microsoft Store. Le paiement et la licence sont gérés par Microsoft, selon sa <a href="https://privacy.microsoft.com/" rel="noopener">déclaration de confidentialité</a>&#160;: Saetta demande à Windows si la licence est active et si une nouvelle version est disponible (au démarrage, quand vous ouvrez les Paramètres et, si les raccourcis clavier sont activés, à l'ouverture de session Windows puis toutes les six heures), sans rien envoyer sur vous ni sur vos fichiers.</p>
+    <p>Saetta demande aussi à un serveur Cloudflare si ce site vend des clés de Saetta Professional&#160;: au démarrage (au plus toutes les six heures), quand vous ouvrez la page Saetta Professional dans les Paramètres, quand vous ouvrez un lien d'activation et quand vous lancez l'achat. Aujourd'hui, le site ne vend pas de clés. La requête ne contient que la version de Saetta&#160;: elle n'envoie rien sur vous, sur votre PC ni sur vos fichiers. Comme tout service web, le serveur conserve pendant quelques jours les requêtes reçues, avec l'adresse IP, pour détecter les pannes et les abus. Si un jour le site vend des clés, cette politique sera mise à jour avant.</p>
+
+    <h2>Commentaires et assistance</h2>
+    <p>Depuis la section Commentaires de l'application, vous pouvez nous écrire un message. Vous envoyez le texte, le type de message, la langue de l'application, la version de Saetta et, si vous les ajoutez, les fichiers joints et l'adresse e-mail à laquelle vous répondre. Si vous laissez cochée la case «&#160;Inclure les informations techniques&#160;», s'y ajoutent la version de Windows et sa langue, le type de processeur, la provenance de l'installation de Saetta, l'édition (gratuite ou Professional) et un paquet de diagnostic avec les journaux de Saetta, dans lequel les chemins, les noms de fichiers et de dossiers, votre nom d'utilisateur et le nom du PC sont remplacés par des espaces réservés avant l'envoi. Avec «&#160;Afficher ce qui est envoyé&#160;», vous voyez le message et la liste de ce qui part&#160;; le paquet de diagnostic s'ouvre avec «&#160;Créer un paquet de diagnostic&#160;».</p>
+    <p>Le message passe par un serveur Cloudflare, qui le transfère par e-mail via Resend à notre adresse d'assistance et n'en conserve rien&#160;: ni le texte, ni les fichiers, ni votre adresse. L'adresse IP sert à limiter les abus, dans un compteur effacé sous 25 heures, et reste quelques jours dans le journal des requêtes décrit plus haut. Si l'envoi direct échoue, le message est préparé dans votre programme de messagerie ou votre service de messagerie dans le navigateur, et c'est vous qui l'envoyez. Nous n'utilisons le message et votre adresse que pour vous répondre et résoudre le problème&#160;; l'e-mail reste dans notre boîte tant que l'assistance en a besoin et vous pouvez en demander la suppression en nous écrivant.</p>
+
+    <h2>Ce site</h2>
+    <p>Le site est hébergé par GitHub Pages, qui reçoit l'adresse IP de ses visiteurs. Il ne dépose pas de cookies et ne fait pas de statistiques&#160;; il ne retient dans votre navigateur que la langue choisie. Il ne charge rien depuis d'autres sites.</p>
+
+    <h2>Modifications et contact</h2>
+    <p>Si cette politique change, la nouvelle version sera publiée ici avec la date mise à jour. Pour toute question&#160;: <a href="mailto:wumingdev9472@gmail.com">wumingdev9472@gmail.com</a></p>
+  </article>
+
   <article class="doc" id="zh" lang="zh">
     <div class="eyebrow">隐私</div>
     <h1>隐私政策</h1>
@@ -213,6 +249,42 @@
     <p>如果本政策发生变更，新版本将在此发布并更新日期。如有任何问题： <a href="mailto:wumingdev9472@gmail.com">wumingdev9472@gmail.com</a></p>
   </article>
 
+  <article class="doc" id="ko" lang="ko">
+    <div class="eyebrow">개인정보</div>
+    <h1>개인정보 처리방침</h1>
+    <p class="meta">최종 업데이트: 2026년 11월 13일</p>
+
+    <p class="key">Saetta는 개인 데이터를 수집하지 않습니다. 계정이 필요 없고, 광고를 표시하지 않으며, 사용 통계도 없습니다. 아래에 설명한 일, 곧 라이선스, 업데이트, 그리고 사용자가 보내기로 한 메시지를 위해서만 인터넷에 연결합니다.</p>
+    <p>Saetta는 파일을 복사, 이동, 삭제하는 WumingDev의 Windows 프로그램입니다. 사용자가 지정한 파일과 폴더에서만 작동하며, 그 내용은 절대 PC 밖으로 나가지 않습니다.</p>
+
+    <h2>PC에 남는 것</h2>
+    <p>Saetta는 작동을 위해 컴퓨터의 자체 폴더에 다음을 저장합니다.</p>
+    <ul>
+      <li>설정</li>
+      <li>작업 기록: 경로, 파일 수, 크기, 소요 시간, 결과</li>
+      <li>진행 중인 작업(중단 후 이어서 할 수 있도록)</li>
+      <li>문제를 진단하기 위한 오류 로그</li>
+    </ul>
+    <p>보고서를 켜면 Saetta는 사용자가 고른 폴더에 보고서를 저장합니다. 기록은 앱에서 "기록 지우기"로 지울 수 있고, Saetta를 제거하면 보고서를 뺀 나머지가 모두 지워집니다.</p>
+
+    <h2>바로 가기 키</h2>
+    <p>바로 가기 키를 켜면 Saetta는 파일 탐색기가 앞에 있을 때 Ctrl+V와 Delete 키에만 반응합니다. 다른 키는 모두 무시하며, 입력한 내용을 기록하거나 보내지 않습니다.</p>
+
+    <h2>구매 및 업데이트</h2>
+    <p>Saetta Professional은 Microsoft Store를 통해 앱에서 구매합니다. 결제와 라이선스는 Microsoft가 자사 <a href="https://privacy.microsoft.com/" rel="noopener">개인정보처리방침</a>에 따라 관리합니다. Saetta는 라이선스가 활성 상태인지, 새 버전이 있는지를 Windows에 묻습니다(시작할 때, 설정을 열 때, 그리고 바로 가기 키가 켜져 있으면 Windows에 로그인할 때와 그 뒤 6시간마다). 이때 사용자나 파일에 관한 정보는 아무것도 보내지 않습니다.</p>
+    <p>또한 Saetta는 이 사이트에서 Saetta Professional 키를 판매하는지 Cloudflare 서버에 묻습니다. 시작할 때(최대 6시간에 한 번), 설정에서 Saetta Professional 페이지를 열 때, 활성화 링크를 열 때, 구매를 시작할 때입니다. 현재 이 사이트는 키를 판매하지 않습니다. 요청에는 Saetta 버전만 담기며, 사용자, PC, 파일에 관한 정보는 보내지 않습니다. 다른 웹 서비스와 마찬가지로 서버는 장애와 남용을 찾기 위해 받은 요청을 IP 주소와 함께 며칠 동안 기록합니다. 언젠가 이 사이트에서 키를 판매하게 되면 그 전에 이 방침을 업데이트합니다.</p>
+
+    <h2>피드백 및 지원</h2>
+    <p>앱의 피드백 섹션에서 메시지를 보낼 수 있습니다. 보내는 것은 본문, 메시지 종류, 앱 언어, Saetta 버전, 그리고 추가한 경우 첨부 파일과 회신받을 이메일 주소입니다. "기술 정보 포함" 확인란을 켜 두면 Windows 버전과 언어, 프로세서 종류, Saetta를 설치한 경로, 에디션(무료 또는 Professional), 그리고 Saetta 로그가 담긴 진단 패키지가 더해집니다. 진단 패키지의 경로, 파일 및 폴더 이름, 사용자 이름, PC 이름은 보내기 전에 자리 표시자로 바뀝니다. "보내는 내용 보기"로 메시지와 보내는 항목 목록을 볼 수 있고, 진단 패키지는 "진단 패키지 만들기"로 열 수 있습니다.</p>
+    <p>메시지는 Cloudflare 서버를 거쳐 Resend를 통해 이메일로 지원 주소에 전달되며, 서버에는 본문도 파일도 주소도 아무것도 남지 않습니다. IP 주소는 남용을 막기 위해 25시간 안에 지워지는 카운터에 쓰이고, 위에서 설명한 요청 기록에 며칠 동안 남습니다. 직접 보내기가 실패하면 메시지가 사용자의 메일 프로그램이나 브라우저의 메일 서비스에 준비되고, 사용자가 직접 보냅니다. 메시지와 주소는 답장하고 문제를 해결하는 데만 사용합니다. 이메일은 지원에 필요한 동안 받은 편지함에 남으며, 메일로 요청하면 삭제할 수 있습니다.</p>
+
+    <h2>이 사이트</h2>
+    <p>이 사이트는 GitHub Pages에서 호스팅되며, GitHub Pages는 방문자의 IP 주소를 받습니다. 쿠키를 쓰지 않고 통계도 없으며, 브라우저에는 고른 언어만 기억합니다. 다른 사이트에서 아무것도 불러오지 않습니다.</p>
+
+    <h2>변경 및 문의</h2>
+    <p>이 방침이 바뀌면 새 버전을 날짜와 함께 여기에 게시합니다. 문의: <a href="mailto:wumingdev9472@gmail.com">wumingdev9472@gmail.com</a></p>
+  </article>
+
 </div>
 </main>
 
@@ -230,21 +302,23 @@
 </footer>
 <script>
 /* One language at a time, the same choice as the rest of the site: one picked before, else
-   the first of the browser's languages the page has, else English. A #it, #en, #de, #es or
-   #zh link opens that one. Without JavaScript every language stays visible. The header's and
+   the first of the browser's languages the page has, else English. A #it, #en, #de, #es, #fr,
+   #zh or #ko link opens that one. Without JavaScript every language stays visible. The header's and
    footer's few words follow the language shown (the same words as the dictionaries'
    nav.lang, nav.theme and foot.* keys), and the logo and "What's new" lead to that language's
    pages. The theme button is js/site.js's, as on every page. */
 (function () {
-  var langs = ["it", "en", "de", "es", "zh"];
+  var langs = ["it", "en", "de", "es", "fr", "zh", "ko"];
   var words = {
     it: { lang: "Lingua", theme: "Tema chiaro o scuro", label: "Note legali", copy: "© 2026 WumingDev. Tutti i diritti riservati.", changelog: "Novità", terms: "Termini", privacy: "Privacy", licenses: "Avvisi di terze parti", contact: "Contatti" },
     en: { lang: "Language", theme: "Light or dark theme", label: "Legal notes", copy: "© 2026 WumingDev. All rights reserved.", changelog: "What's new", terms: "Terms", privacy: "Privacy", licenses: "Third-party notices", contact: "Contact" },
     de: { lang: "Sprache", theme: "Helles oder dunkles Design", label: "Rechtliche Hinweise", copy: "© 2026 WumingDev. Alle Rechte vorbehalten.", changelog: "Neuigkeiten", terms: "AGB", privacy: "Datenschutz", licenses: "Hinweise zu Drittanbietern", contact: "Kontakt" },
     es: { lang: "Idioma", theme: "Tema claro u oscuro", label: "Avisos legales", copy: "© 2026 WumingDev. Todos los derechos reservados.", changelog: "Novedades", terms: "Términos", privacy: "Privacidad", licenses: "Avisos de terceros", contact: "Contacto" },
-    zh: { lang: "语言", theme: "浅色或深色主题", label: "法律声明", copy: "© 2026 WumingDev。保留所有权利。", changelog: "更新日志", terms: "条款", privacy: "隐私", licenses: "第三方声明", contact: "联系方式" }
+    fr: { lang: "Langue", theme: "Thème clair ou sombre", label: "Mentions légales", copy: "© 2026 WumingDev. Tous droits réservés.", changelog: "Nouveautés", terms: "Conditions", privacy: "Confidentialité", licenses: "Avis de tiers", contact: "Contact" },
+    zh: { lang: "语言", theme: "浅色或深色主题", label: "法律声明", copy: "© 2026 WumingDev。保留所有权利。", changelog: "更新日志", terms: "条款", privacy: "隐私", licenses: "第三方声明", contact: "联系方式" },
+    ko: { lang: "언어", theme: "밝은 테마 또는 어두운 테마", label: "법적 고지", copy: "© 2026 WumingDev. 모든 권리 보유.", changelog: "새로운 기능", terms: "약관", privacy: "개인정보", licenses: "타사 고지", contact: "문의" }
   };
-  var folders = { it: "it/", en: "", de: "de/", es: "es/", zh: "zh/" };
+  var folders = { it: "it/", en: "", de: "de/", es: "es/", fr: "fr/", zh: "zh/", ko: "ko/" };
   var picker = document.getElementById("lang");
   var theme = document.getElementById("theme");
   function show(lang) {
@@ -274,6 +348,6 @@
   });
 })();
 </script>
-<script src="js/site.js?v=42"></script>
+<script src="js/site.js?v=44"></script>
 </body>
 </html>

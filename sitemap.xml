@@ -2,160 +2,262 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://saetta.net/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
   </url>
   <url>
     <loc>https://saetta.net/it/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
   </url>
   <url>
     <loc>https://saetta.net/de/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
   </url>
   <url>
     <loc>https://saetta.net/es/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
+  </url>
+  <url>
+    <loc>https://saetta.net/fr/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
   </url>
   <url>
     <loc>https://saetta.net/zh/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
+  </url>
+  <url>
+    <loc>https://saetta.net/ko/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/"/>
   </url>
   <url>
     <loc>https://saetta.net/benchmark/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
   </url>
   <url>
     <loc>https://saetta.net/it/benchmark/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
   </url>
   <url>
     <loc>https://saetta.net/de/benchmark/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
   </url>
   <url>
     <loc>https://saetta.net/es/benchmark/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
+  </url>
+  <url>
+    <loc>https://saetta.net/fr/benchmark/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
   </url>
   <url>
     <loc>https://saetta.net/zh/benchmark/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
+  </url>
+  <url>
+    <loc>https://saetta.net/ko/benchmark/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/benchmark/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/benchmark/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/benchmark/"/>
   </url>
   <url>
     <loc>https://saetta.net/changelog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
   </url>
   <url>
     <loc>https://saetta.net/it/changelog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
   </url>
   <url>
     <loc>https://saetta.net/de/changelog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
   </url>
   <url>
     <loc>https://saetta.net/es/changelog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
+  </url>
+  <url>
+    <loc>https://saetta.net/fr/changelog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
   </url>
   <url>
     <loc>https://saetta.net/zh/changelog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
+  </url>
+  <url>
+    <loc>https://saetta.net/ko/changelog/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saetta.net/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://saetta.net/it/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://saetta.net/de/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saetta.net/es/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://saetta.net/fr/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://saetta.net/zh/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://saetta.net/ko/changelog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saetta.net/changelog/"/>
   </url>
   <url>
     <loc>https://saetta.net/privacy.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://saetta.net/terms.html</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>

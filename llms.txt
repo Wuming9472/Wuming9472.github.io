@@ -34,13 +34,13 @@
 ## Facts
 
 - Privacy: no account, no telemetry, no data collection. The network is used through Windows and the Microsoft Store to check the Saetta Professional license and whether a new version is available (when Saetta starts, when Settings opens and, if the File Explorer integration is on, at sign-in and then every six hours), and through Saetta's own server only for a sales-status check that carries nothing but Saetta's version and, when the user sends one, to deliver a message from the Feedback page to the developer (logs anonymized first, nothing stored on the server).
-- Languages: English, Italian, German, Spanish and Simplified Chinese.
+- Languages: English, Italian, German, Spanish, French, Simplified Chinese and Korean.
 - Requirements: Windows 11 or Windows 10 (version 1809 or later), 64-bit PC. Administrator permission is asked for only when a copy needs it.
 - Category: file copy utilities for Windows, like TeraCopy, FastCopy or Ultracopier.
 
 ## Links
 
 - [Saetta on the Microsoft Store](https://apps.microsoft.com/detail/9N3TNPDLFPZW): free download
-- [Website](https://saetta.net/), also in [Italian](https://saetta.net/it/), [German](https://saetta.net/de/), [Spanish](https://saetta.net/es/) and [Simplified Chinese](https://saetta.net/zh/)
+- [Website](https://saetta.net/), also in [Italian](https://saetta.net/it/), [German](https://saetta.net/de/), [Spanish](https://saetta.net/es/), [French](https://saetta.net/fr/), [Simplified Chinese](https://saetta.net/zh/) and [Korean](https://saetta.net/ko/)
 - [Privacy policy](https://saetta.net/privacy.html)
 - Contact: wumingdev9472@gmail.com
