@@ -71,7 +71,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/saetta-192.png">
 <link rel="apple-touch-icon" href="../assets/saetta-256.png">
 <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=44">
+<link rel="stylesheet" href="../css/site.css?v=45">
 </head>
 <body>
 
@@ -393,33 +393,19 @@
   <div class="container">
     <div class="section-head">
       <h2 class="section-title sa-h" id="prezzi-title" data-i18n="price.title">免费开始。需要时升级到 Professional。</h2>
-      <p class="intro sa-rv" data-i18n="home.priceText">Saetta Professional 可直接在应用内通过 Microsoft Store 激活。价格由 Microsoft Store 确定，可能因国家或地区而异。</p>
+      <p class="intro sa-rv" data-i18n="home.priceText">Saetta 个人使用免费。如果你作为自由职业者或个体从业者将其用于工作，需要 Saetta Professional。</p>
     </div>
     <div class="prices">
       <div class="price-card card-hover sa-rv">
         <h3>Saetta</h3>
         <div class="price-amount"><b data-i18n="price.zero">€0</b><span data-i18n="price.forever">永久</span></div>
-        <p data-i18n="price.freeText">全速运行和所有基础功能，不限文件数量或大小。</p>
-        <ul class="price-list">
-          <li data-i18n="home.free1">快速复制，没有限制</li>
-          <li data-i18n="home.free2">文件资源管理器集成</li>
-          <li data-i18n="home.free3">使用 xxHash3 进行完整性校验</li>
-          <li data-i18n="home.free4">快速删除</li>
-          <li data-i18n="home.free5">“复制到…”和“移动到…”、排除项、历史记录</li>
-        </ul>
+        <p data-i18n="price.freeDesc">供个人和家庭使用。全速运行和所有基础功能，不限文件数量或大小。</p>
         <a class="store-badge store-badge-card themed store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW"><img class="on-light" src="../assets/store-badge/zh-dark.svg" width="161" height="44" loading="lazy" alt="从商店下载 Microsoft Store" data-i18n-alt="home.storeAlt"><img class="on-dark" src="../assets/store-badge/zh-light.svg" width="161" height="44" loading="lazy" alt="从商店下载 Microsoft Store" data-i18n-alt="home.storeAlt"></a>
       </div>
       <div class="price-card pro card-hover sa-rv sa-d2" id="pro-card">
         <h3><img src="../assets/saetta-64.png" alt="" width="26" height="26">Saetta Professional</h3>
         <div class="price-amount"><b class="price-value">€29.99</b><span data-i18n="price.onceBadge">一次性购买</span></div>
-        <p data-i18n="home.proText">一次购买，无需续费。许可证与你的 Microsoft 账户绑定，在你使用该账户的电脑上均有效。</p>
-        <ul class="price-list">
-          <li data-i18n="home.pro1">免费版的全部功能，另加：</li>
-          <li data-i18n="home.pro2">70 多种算法的校验，以及校验和文件</li>
-          <li data-i18n="home.pro3">中断后继续</li>
-          <li data-i18n="home.pro4">文件夹同步和计划备份</li>
-          <li data-i18n="home.pro5">报告、结束时运行命令、安全删除、速度限制</li>
-        </ul>
+        <p data-i18n="price.proDesc">适合个人使用，以及自由职业者、个体从业者等以个人身份工作的人。适用于你的所有电脑，并与你的 Microsoft 帐户绑定。</p>
         <a class="btn btn-light store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW" data-i18n="price.getPro">下载并激活 Professional</a>
       </div>
     </div>
@@ -433,8 +419,9 @@
       <details class="sa-rv"><summary><span data-i18n="faq.q1">Saetta 会取代文件资源管理器吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA1">不会。Saetta 集成在文件资源管理器中并与其协同工作：你可以通过右键菜单使用它，如果愿意，也可以使用 Ctrl+V 和 Delete。</p></details>
       <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q2">我的文件安全吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA2">安全。如果你取消操作，未完成的文件会被移除，而要替换的文件在 Saetta 开始写入它们之前保持不变。</p></details>
       <details class="sa-rv"><summary><span data-i18n="faq.q5">Saetta Professional 是订阅吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA3">不是。它是一次性购买，由 Microsoft Store 管理，并与你的 Microsoft 账户绑定。</p></details>
-      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q6">支持哪些 Windows 版本？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">Windows 11 和 Windows 10 1809 及更高版本，64 位电脑。</p></details>
-      <details class="sa-rv"><summary><span data-i18n="faq.q7">能和 Total Commander 等其他文件管理器一起用吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">可以，从 1.4.8 版开始支持 Total Commander、Directory Opus、Double Commander 和 One Commander。在 Saetta 中打开“设置 › 文件管理器”，打开该程序的开关：卡片上会说明哪些按键和按钮交给 Saetta。</p></details>
+      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q8">我可以在工作中免费使用 Saetta 吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a8">如果你是自由职业者或个体从业者，须购买 Saetta Professional。目前，企业、公共机构和学校可以免费使用 Saetta。</p></details>
+      <details class="sa-rv"><summary><span data-i18n="faq.q6">支持哪些 Windows 版本？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">Windows 11 和 Windows 10 1809 及更高版本，64 位电脑。</p></details>
+      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q7">能和 Total Commander 等其他文件管理器一起用吗？</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">可以，从 1.4.8 版开始支持 Total Commander、Directory Opus、Double Commander 和 One Commander。在 Saetta 中打开“设置 › 文件管理器”，打开该程序的开关：卡片上会说明哪些按键和按钮交给 Saetta。</p></details>
     </div>
   </div>
 </section>
@@ -467,7 +454,7 @@
   </div>
 </footer>
 
-<script src="../js/i18n-zh.js?v=44"></script>
-<script src="../js/site.js?v=44"></script>
+<script src="../js/i18n-zh.js?v=45"></script>
+<script src="../js/site.js?v=45"></script>
 </body>
 </html>

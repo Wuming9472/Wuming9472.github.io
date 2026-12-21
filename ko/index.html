@@ -71,7 +71,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/saetta-192.png">
 <link rel="apple-touch-icon" href="../assets/saetta-256.png">
 <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=44">
+<link rel="stylesheet" href="../css/site.css?v=45">
 </head>
 <body>
 
@@ -393,33 +393,19 @@
   <div class="container">
     <div class="section-head">
       <h2 class="section-title sa-h" id="prezzi-title" data-i18n="price.title">무료로 시작하세요. 필요할 때 Professional로 업그레이드하세요.</h2>
-      <p class="intro sa-rv" data-i18n="home.priceText">Saetta Professional은 Microsoft Store를 통해 앱에서 바로 활성화합니다. 가격은 Microsoft Store가 정하며 국가마다 다를 수 있습니다.</p>
+      <p class="intro sa-rv" data-i18n="home.priceText">Saetta는 개인 용도로 무료입니다. 프리랜서나 자영업자처럼 자신의 일을 위해 사용한다면 Saetta Professional이 필요합니다.</p>
     </div>
     <div class="prices">
       <div class="price-card card-hover sa-rv">
         <h3>Saetta</h3>
         <div class="price-amount"><b data-i18n="price.zero">€0</b><span data-i18n="price.forever">영구</span></div>
-        <p data-i18n="price.freeText">최고 속도와 모든 기본 기능을 파일 수나 크기 제한 없이 사용합니다.</p>
-        <ul class="price-list">
-          <li data-i18n="home.free1">제한 없는 빠른 복사</li>
-          <li data-i18n="home.free2">파일 탐색기 통합</li>
-          <li data-i18n="home.free3">xxHash3로 무결성 검증</li>
-          <li data-i18n="home.free4">빠른 삭제</li>
-          <li data-i18n="home.free5">다음 위치로 복사… 및 다음 위치로 이동…, 제외 항목, 기록</li>
-        </ul>
+        <p data-i18n="price.freeDesc">개인 및 가정용입니다. 최고 속도와 모든 기본 기능을 파일 수나 크기 제한 없이 사용합니다.</p>
         <a class="store-badge store-badge-card themed store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW"><img class="on-light" src="../assets/store-badge/ko-dark.svg" width="161" height="44" loading="lazy" alt="Microsoft Store에서 다운로드" data-i18n-alt="home.storeAlt"><img class="on-dark" src="../assets/store-badge/ko-light.svg" width="161" height="44" loading="lazy" alt="Microsoft Store에서 다운로드" data-i18n-alt="home.storeAlt"></a>
       </div>
       <div class="price-card pro card-hover sa-rv sa-d2" id="pro-card">
         <h3><img src="../assets/saetta-64.png" alt="" width="26" height="26">Saetta Professional</h3>
         <div class="price-amount"><b class="price-value">€29.99</b><span data-i18n="price.onceBadge">한 번 구매</span></div>
-        <p data-i18n="home.proText">한 번만 결제하며 갱신이 없습니다. 라이선스는 Microsoft 계정에 연결되며 그 계정을 사용하는 PC에서 유효합니다.</p>
-        <ul class="price-list">
-          <li data-i18n="home.pro1">무료 버전의 모든 기능에 더해:</li>
-          <li data-i18n="home.pro2">70개가 넘는 알고리즘으로 검증 및 체크섬 파일</li>
-          <li data-i18n="home.pro3">중단 후 이어서 복사</li>
-          <li data-i18n="home.pro4">폴더 동기화 및 예약된 백업</li>
-          <li data-i18n="home.pro5">보고서, 마지막 명령, 안전한 삭제, 속도 제한</li>
-        </ul>
+        <p data-i18n="price.proDesc">개인 용도와 프리랜서, 자영업자처럼 자신의 일을 하는 분을 위한 버전입니다. 모든 PC에서 사용할 수 있으며 Microsoft 계정에 연결됩니다.</p>
         <a class="btn btn-light store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW" data-i18n="price.getPro">다운로드하고 Professional 활성화</a>
       </div>
     </div>
@@ -433,8 +419,9 @@
       <details class="sa-rv"><summary><span data-i18n="faq.q1">Saetta가 파일 탐색기를 대신하나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA1">아니요. Saetta는 파일 탐색기에 통합되어 함께 작동합니다. 마우스 오른쪽 단추 메뉴에서 사용하고, 원하면 Ctrl+V와 Delete 키로도 사용합니다.</p></details>
       <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q2">제 파일은 안전한가요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA2">예. 작업을 취소하면 완성되지 않은 파일은 제거되고, 바꿀 파일은 Saetta가 그 파일을 쓸 차례가 될 때까지 그대로 남습니다.</p></details>
       <details class="sa-rv"><summary><span data-i18n="faq.q5">Saetta Professional은 구독인가요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA3">아니요. Microsoft Store가 관리하고 Microsoft 계정에 연결되는 한 번 구매입니다.</p></details>
-      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q6">어떤 버전의 Windows를 지원하나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">64비트 PC의 Windows 11 및 버전 1809 이상의 Windows 10.</p></details>
-      <details class="sa-rv"><summary><span data-i18n="faq.q7">Total Commander 같은 다른 파일 관리자에서도 작동하나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">예, 버전 1.4.8부터 Total Commander, Directory Opus, Double Commander, One Commander에서 작동합니다. Saetta에서 설정 › 파일 관리자를 열고 해당 프로그램의 스위치를 켜세요. 그 카드에 어떤 키와 버튼이 Saetta로 넘어가는지 나와 있습니다.</p></details>
+      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q8">직장에서 Saetta를 무료로 사용할 수 있나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a8">프리랜서나 자영업자로 일한다면 Saetta Professional을 구매해야 합니다. 현재 기업, 공공 기관, 학교는 Saetta를 무료로 사용할 수 있습니다.</p></details>
+      <details class="sa-rv"><summary><span data-i18n="faq.q6">어떤 버전의 Windows를 지원하나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">64비트 PC의 Windows 11 및 버전 1809 이상의 Windows 10.</p></details>
+      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q7">Total Commander 같은 다른 파일 관리자에서도 작동하나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">예, 버전 1.4.8부터 Total Commander, Directory Opus, Double Commander, One Commander에서 작동합니다. Saetta에서 설정 › 파일 관리자를 열고 해당 프로그램의 스위치를 켜세요. 그 카드에 어떤 키와 버튼이 Saetta로 넘어가는지 나와 있습니다.</p></details>
     </div>
   </div>
 </section>
@@ -467,7 +454,7 @@
   </div>
 </footer>
 
-<script src="../js/i18n-ko.js?v=44"></script>
-<script src="../js/site.js?v=44"></script>
+<script src="../js/i18n-ko.js?v=45"></script>
+<script src="../js/site.js?v=45"></script>
 </body>
 </html>

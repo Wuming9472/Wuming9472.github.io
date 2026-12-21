@@ -92,7 +92,11 @@ window.SAETTA_FR = {
   "home.benchAll": "Aller aux benchmarks complets",
 
   "price.title": "Commencez gratuitement. Passez à Professional quand vous en avez besoin.",
-  "home.priceText": "Saetta Professional s'active directement depuis l'application, via le Microsoft Store. Le prix est fixé par le Microsoft Store et peut varier selon le pays.",
+  "home.priceText": "Saetta est gratuit pour un usage personnel. Si vous l'utilisez pour votre propre activité, en profession libérale ou comme indépendant, il vous faut Saetta Professional.",
+  "price.freeDesc": "Pour un usage personnel et domestique. Pleine vitesse et toutes les fonctionnalités de base, sans limite de nombre de fichiers ni de taille.",
+  "price.proDesc": "Pour un usage personnel et pour ceux qui travaillent à leur compte, comme les professions libérales et les indépendants. Valable sur tous vos PC et liée à votre compte Microsoft.",
+  "faq.q8": "Puis-je utiliser Saetta gratuitement au travail ?",
+  "faq.a8": "Si vous travaillez à votre compte, en profession libérale ou comme indépendant, vous devez acheter Saetta Professional. Pour l'instant, les entreprises, les administrations et les écoles peuvent utiliser Saetta gratuitement.",
   "price.forever": "Pour toujours", "price.zero": "0 €", "price.freeText": "Pleine vitesse et toutes les fonctionnalités de base, sans limite de nombre de fichiers ni de taille.",
   "home.free1": "Copies rapides, sans limites", "home.free2": "Intégration à l'Explorateur de fichiers", "home.free3": "Vérification de l'intégrité avec xxHash3", "home.free4": "Suppression rapide", "home.free5": "Copier vers… et Déplacer vers…, exclusions, historique",
   "price.onceBadge": "Achat unique",

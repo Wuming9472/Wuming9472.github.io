@@ -92,7 +92,11 @@ window.SAETTA_KO = {
   "home.benchAll": "전체 벤치마크로 이동",
 
   "price.title": "무료로 시작하세요. 필요할 때 Professional로 업그레이드하세요.",
-  "home.priceText": "Saetta Professional은 Microsoft Store를 통해 앱에서 바로 활성화합니다. 가격은 Microsoft Store가 정하며 국가마다 다를 수 있습니다.",
+  "home.priceText": "Saetta는 개인 용도로 무료입니다. 프리랜서나 자영업자처럼 자신의 일을 위해 사용한다면 Saetta Professional이 필요합니다.",
+  "price.freeDesc": "개인 및 가정용입니다. 최고 속도와 모든 기본 기능을 파일 수나 크기 제한 없이 사용합니다.",
+  "price.proDesc": "개인 용도와 프리랜서, 자영업자처럼 자신의 일을 하는 분을 위한 버전입니다. 모든 PC에서 사용할 수 있으며 Microsoft 계정에 연결됩니다.",
+  "faq.q8": "직장에서 Saetta를 무료로 사용할 수 있나요?",
+  "faq.a8": "프리랜서나 자영업자로 일한다면 Saetta Professional을 구매해야 합니다. 현재 기업, 공공 기관, 학교는 Saetta를 무료로 사용할 수 있습니다.",
   "price.forever": "영구", "price.zero": "€0", "price.freeText": "최고 속도와 모든 기본 기능을 파일 수나 크기 제한 없이 사용합니다.",
   "home.free1": "제한 없는 빠른 복사", "home.free2": "파일 탐색기 통합", "home.free3": "xxHash3로 무결성 검증", "home.free4": "빠른 삭제", "home.free5": "다음 위치로 복사… 및 다음 위치로 이동…, 제외 항목, 기록",
   "price.onceBadge": "한 번 구매",

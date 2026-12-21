@@ -71,7 +71,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../assets/saetta-192.png">
 <link rel="apple-touch-icon" href="../assets/saetta-256.png">
 <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css?v=44">
+<link rel="stylesheet" href="../css/site.css?v=45">
 </head>
 <body>
 
@@ -393,33 +393,19 @@
   <div class="container">
     <div class="section-head">
       <h2 class="section-title sa-h" id="prezzi-title" data-i18n="price.title">Commencez gratuitement. Passez à Professional quand vous en avez besoin.</h2>
-      <p class="intro sa-rv" data-i18n="home.priceText">Saetta Professional s'active directement depuis l'application, via le Microsoft Store. Le prix est fixé par le Microsoft Store et peut varier selon le pays.</p>
+      <p class="intro sa-rv" data-i18n="home.priceText">Saetta est gratuit pour un usage personnel. Si vous l'utilisez pour votre propre activité, en profession libérale ou comme indépendant, il vous faut Saetta Professional.</p>
     </div>
     <div class="prices">
       <div class="price-card card-hover sa-rv">
         <h3>Saetta</h3>
         <div class="price-amount"><b data-i18n="price.zero">0 €</b><span data-i18n="price.forever">Pour toujours</span></div>
-        <p data-i18n="price.freeText">Pleine vitesse et toutes les fonctionnalités de base, sans limite de nombre de fichiers ni de taille.</p>
-        <ul class="price-list">
-          <li data-i18n="home.free1">Copies rapides, sans limites</li>
-          <li data-i18n="home.free2">Intégration à l'Explorateur de fichiers</li>
-          <li data-i18n="home.free3">Vérification de l'intégrité avec xxHash3</li>
-          <li data-i18n="home.free4">Suppression rapide</li>
-          <li data-i18n="home.free5">Copier vers… et Déplacer vers…, exclusions, historique</li>
-        </ul>
+        <p data-i18n="price.freeDesc">Pour un usage personnel et domestique. Pleine vitesse et toutes les fonctionnalités de base, sans limite de nombre de fichiers ni de taille.</p>
         <a class="store-badge store-badge-card themed store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW"><img class="on-light" src="../assets/store-badge/fr-dark.svg" width="161" height="44" loading="lazy" alt="Télécharger dans le Microsoft Store" data-i18n-alt="home.storeAlt"><img class="on-dark" src="../assets/store-badge/fr-light.svg" width="161" height="44" loading="lazy" alt="Télécharger dans le Microsoft Store" data-i18n-alt="home.storeAlt"></a>
       </div>
       <div class="price-card pro card-hover sa-rv sa-d2" id="pro-card">
         <h3><img src="../assets/saetta-64.png" alt="" width="26" height="26">Saetta Professional</h3>
         <div class="price-amount"><b class="price-value">29,99 €</b><span data-i18n="price.onceBadge">Achat unique</span></div>
-        <p data-i18n="home.proText">Une seule fois, sans renouvellement. La licence est liée à votre compte Microsoft et vaut sur les PC où vous utilisez ce compte.</p>
-        <ul class="price-list">
-          <li data-i18n="home.pro1">Tout ce qu'offre la version gratuite, et aussi :</li>
-          <li data-i18n="home.pro2">Vérification avec plus de 70 algorithmes et fichiers de somme de contrôle</li>
-          <li data-i18n="home.pro3">Reprise après une interruption</li>
-          <li data-i18n="home.pro4">Synchronisation de dossiers et sauvegardes planifiées</li>
-          <li data-i18n="home.pro5">Rapport, commande finale, suppression sécurisée, limite de vitesse</li>
-        </ul>
+        <p data-i18n="price.proDesc">Pour un usage personnel et pour ceux qui travaillent à leur compte, comme les professions libérales et les indépendants. Valable sur tous vos PC et liée à votre compte Microsoft.</p>
         <a class="btn btn-light store-link" href="https://apps.microsoft.com/detail/9N3TNPDLFPZW" data-i18n="price.getPro">Télécharger et activer Professional</a>
       </div>
     </div>
@@ -433,8 +419,9 @@
       <details class="sa-rv"><summary><span data-i18n="faq.q1">Saetta remplace-t-il l'Explorateur de fichiers ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA1">Non. Saetta s'intègre à l'Explorateur de fichiers et travaille à ses côtés : vous l'utilisez depuis le menu du clic droit et, si vous le souhaitez, avec Ctrl+V et Suppr.</p></details>
       <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q2">Mes fichiers sont-ils en sécurité ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA2">Oui. Si vous annulez une opération, les fichiers restés incomplets sont supprimés, et les fichiers à remplacer restent intacts jusqu'à ce que Saetta arrive à leur écriture.</p></details>
       <details class="sa-rv"><summary><span data-i18n="faq.q5">Saetta Professional est-il un abonnement ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="home.faqA3">Non. C'est un achat unique, géré par le Microsoft Store et lié à votre compte Microsoft.</p></details>
-      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q6">Quelles versions de Windows sont prises en charge ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">Windows 11 et Windows 10 à partir de la version 1809, sur les PC 64 bits.</p></details>
-      <details class="sa-rv"><summary><span data-i18n="faq.q7">Fonctionne-t-il avec Total Commander et les autres gestionnaires de fichiers ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">Oui, depuis la version 1.4.8 : avec Total Commander, Directory Opus, Double Commander et One Commander. Dans Saetta, ouvrez Paramètres › Gestionnaires de fichiers et activez l'interrupteur du programme : sa fiche indique quelles touches et quels boutons passent à Saetta.</p></details>
+      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q8">Puis-je utiliser Saetta gratuitement au travail ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a8">Si vous travaillez à votre compte, en profession libérale ou comme indépendant, vous devez acheter Saetta Professional. Pour l'instant, les entreprises, les administrations et les écoles peuvent utiliser Saetta gratuitement.</p></details>
+      <details class="sa-rv"><summary><span data-i18n="faq.q6">Quelles versions de Windows sont prises en charge ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a6">Windows 11 et Windows 10 à partir de la version 1809, sur les PC 64 bits.</p></details>
+      <details class="sa-rv sa-d2"><summary><span data-i18n="faq.q7">Fonctionne-t-il avec Total Commander et les autres gestionnaires de fichiers ?</span><span class="faq-plus" aria-hidden="true">+</span></summary><p data-i18n="faq.a7">Oui, depuis la version 1.4.8 : avec Total Commander, Directory Opus, Double Commander et One Commander. Dans Saetta, ouvrez Paramètres › Gestionnaires de fichiers et activez l'interrupteur du programme : sa fiche indique quelles touches et quels boutons passent à Saetta.</p></details>
     </div>
   </div>
 </section>
@@ -467,7 +454,7 @@
   </div>
 </footer>
 
-<script src="../js/i18n-fr.js?v=44"></script>
-<script src="../js/site.js?v=44"></script>
+<script src="../js/i18n-fr.js?v=45"></script>
+<script src="../js/site.js?v=45"></script>
 </body>
 </html>

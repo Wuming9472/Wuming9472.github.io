@@ -87,7 +87,11 @@ window.SAETTA_ZH = {
   "home.benchAll": "查看完整基准测试",
 
   "price.title": "免费开始。需要时升级到 Professional。",
-  "home.priceText": "Saetta Professional 可直接在应用内通过 Microsoft Store 激活。价格由 Microsoft Store 确定，可能因国家或地区而异。",
+  "home.priceText": "Saetta 个人使用免费。如果你作为自由职业者或个体从业者将其用于工作，需要 Saetta Professional。",
+  "price.freeDesc": "供个人和家庭使用。全速运行和所有基础功能，不限文件数量或大小。",
+  "price.proDesc": "适合个人使用，以及自由职业者、个体从业者等以个人身份工作的人。适用于你的所有电脑，并与你的 Microsoft 帐户绑定。",
+  "faq.q8": "我可以在工作中免费使用 Saetta 吗？",
+  "faq.a8": "如果你是自由职业者或个体从业者，须购买 Saetta Professional。目前，企业、公共机构和学校可以免费使用 Saetta。",
   "price.forever": "永久", "price.zero": "€0", "price.freeText": "全速运行和所有基础功能，不限文件数量或大小。",
   "home.free1": "快速复制，没有限制", "home.free2": "文件资源管理器集成", "home.free3": "使用 xxHash3 进行完整性校验",
   "home.free4": "快速删除", "home.free5": "“复制到…”和“移动到…”、排除项、历史记录",
