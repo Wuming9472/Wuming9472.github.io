@@ -88,7 +88,7 @@ window.SAETTA_ES = {
   "price.title": "Empieza gratis. Pasa a Professional cuando lo necesites.",
   "home.priceText": "Saetta es gratuita para uso personal. Si la usas para trabajar por cuenta propia, como profesional independiente o autónomo, necesitas Saetta Professional.",
   "price.freeDesc": "Para uso personal y doméstico. Velocidad completa y todas las funciones básicas, sin límites de archivos ni de tamaño.",
-  "price.proDesc": "Para uso personal y para quien trabaja por cuenta propia, como profesionales independientes y autónomos. Vale en todos tus PC y queda vinculada a tu cuenta Microsoft.",
+  "price.proDesc": "Para uso personal y para quien trabaja por cuenta propia, como profesionales independientes y autónomos. Vale en todos tus PC y queda vinculada a tu cuenta Microsoft. Puedes probar Saetta Professional gratis durante 14 días.",
   "faq.q8": "¿Puedo usar Saetta gratis en el trabajo?",
   "faq.a8": "Si trabajas por cuenta propia, como profesional independiente o autónomo, debes comprar Saetta Professional. Por ahora, las empresas, administraciones públicas y centros educativos pueden usar Saetta gratis.",
   "price.forever": "Para siempre", "price.zero": "0 €", "price.freeText": "Velocidad completa y todas las funciones básicas, sin límites de archivos ni de tamaño.",

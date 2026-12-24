@@ -89,7 +89,7 @@ window.SAETTA_ZH = {
   "price.title": "免费开始。需要时升级到 Professional。",
   "home.priceText": "Saetta 个人使用免费。如果你作为自由职业者或个体从业者将其用于工作，需要 Saetta Professional。",
   "price.freeDesc": "供个人和家庭使用。全速运行和所有基础功能，不限文件数量或大小。",
-  "price.proDesc": "适合个人使用，以及自由职业者、个体从业者等以个人身份工作的人。适用于你的所有电脑，并与你的 Microsoft 帐户绑定。",
+  "price.proDesc": "适合个人使用，以及自由职业者、个体从业者等以个人身份工作的人。适用于你的所有电脑，并与你的 Microsoft 帐户绑定。可免费试用 Saetta Professional 14 天。",
   "faq.q8": "我可以在工作中免费使用 Saetta 吗？",
   "faq.a8": "如果你是自由职业者或个体从业者，须购买 Saetta Professional。目前，企业、公共机构和学校可以免费使用 Saetta。",
   "price.forever": "永久", "price.zero": "€0", "price.freeText": "全速运行和所有基础功能，不限文件数量或大小。",
